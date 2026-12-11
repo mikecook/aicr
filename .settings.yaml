@@ -152,7 +152,7 @@ security_tools:
 # E2E Testing Tools
 testing_tools:
   # renovate: datasource=github-releases depName=kubernetes/kubernetes depType=testing_tools
-  kubectl: 'v1.37.2'
+  kubectl: 'v1.37.3'
   # kubelogin: Entra exec-plugin for AKS kubeconfigs, installed by uat-azure.yaml
   # via `az aks install-cli` (which defaults to latest without an explicit pin).
   # renovate: datasource=github-releases depName=Azure/kubelogin depType=testing_tools
@@ -164,7 +164,7 @@ testing_tools:
   # renovate: datasource=github-releases depName=tilt-dev/ctlptl depType=testing_tools
   ctlptl: '0.9.6'
   # renovate: datasource=github-releases depName=tilt-dev/tilt depType=testing_tools
-  tilt: '0.37.9'
+  tilt: '0.38.0'
   # Keep in step with sigs.k8s.io/controller-runtime in go.mod: setup-envtest is
   # released from that repo under the tools/setup-envtest/vX.Y.Z tag series, and
   # the envtest control-plane binaries it fetches are matched to the
@@ -190,27 +190,27 @@ testing_tools:
   # tools/setup-tools covers local dev on other platforms.
   setup_envtest_sha256_linux_amd64: '581fc193f1b9d1603956e59be02f3c2fd5747487396403cf021664f78ced0ebe'
   # renovate: datasource=github-releases depName=helm/helm depType=testing_tools
-  helm: 'v4.3.2'
+  helm: 'v4.3.3'
   # renovate: datasource=github-releases depName=databus23/helm-diff depType=testing_tools
-  helm_diff: 'v3.15.15'
+  helm_diff: 'v3.15.16'
   # helm_diff_checksums are refreshed automatically by tools/update-helm-diff-checksums
   # via Renovate postUpgradeTasks whenever the helm-diff version above is bumped.
   # The darwin_* keys name GOOS (matching the sibling blocks); upstream labels
   # those release assets "macos".
   helm_diff_checksums:
-    linux_amd64: '504e99410611daa70702362e1b10dc74929df8a912cb3f6b5d21d1ee9d0cb7d9'
-    linux_arm64: 'fc046bf3c3f63a435741fe8c37a9d740dfa17ea7f5f0c2a9da2c0222bb4384e6'
-    darwin_amd64: '214d890745b45679400442552ad4554fb4df622b92d031931536eff85bdb46c2'
-    darwin_arm64: 'af2834052ba32fe8006a44a31db16cad30baf1c46f6b59160b092974578d7798'
+    linux_amd64: '41396f43a9cbd78831d72cd28f30e828a2d8f158d0c9c1acacfe1bafbaeb703f'
+    linux_arm64: '2459d44b46d628e70de79cc3cbf70788f1e97aef6924398628f44452b1245e9b'
+    darwin_amd64: '6711ea5ed9c0b205301c55df45be9ab760d2a30f5ca55ebf9c6df00cb66cff76'
+    darwin_arm64: '60a0f6db457daa44858f7b84596878f0643f423fce6b5a4e5a7deb4971997875'
   # renovate: datasource=github-releases depName=helmfile/helmfile depType=testing_tools
-  helmfile: 'v1.8.4'
+  helmfile: 'v1.8.7'
   # helmfile_checksums are refreshed automatically by tools/update-helmfile-checksums
   # via Renovate postUpgradeTasks whenever the helmfile version above is bumped.
   helmfile_checksums:
-    linux_amd64: '1f19ced8adb0cdf2350e94ca598cf64e390d8c21d0d9b4bdc1c9f246d4591c9d'
-    linux_arm64: '96f898a9faf236e06c5e65bf39a7f4ca727f5e911be1b28e2c2f80adabc132ed'
-    darwin_amd64: '859ab46d4608ebc1005c5f7c3c07d35562330340795b40750dbb316aae608390'
-    darwin_arm64: '61e7fa5401269785d6ee7bc1eac21e614371c00c705fda6e2e9f9d02c0fbc7b3'
+    linux_amd64: '33ce9d7507fb631a59361fb78878e48050932326f26b8a1e3946d774b6623bc2'
+    linux_arm64: 'fe86044ea1499d1b2b4650ec73f8929371db162897c04b37263b3000e645bdd9'
+    darwin_amd64: '11a5be75c8be7dc0d36e41a6b4f6bd2aa97ff899459f9b74888284abf689cd97'
+    darwin_arm64: '221b3a8b169514e75510f378d1658571dec4f1e3742baadbb8e3661f8f19399e'
   # renovate: datasource=github-releases depName=kubernetes-sigs/kwok depType=testing_tools
   kwok: 'v0.8.0'
   # renovate: datasource=github-releases depName=kyverno/chainsaw depType=testing_tools
@@ -233,7 +233,7 @@ testing_tools:
   # Run with USE_SSL=1: sigstore's awskms signer hardcodes https://, so the e2e
   # serves TLS with a mkcert cert (see mkcert below).
   # renovate: datasource=docker depName=ministackorg/ministack depType=testing_tools
-  ministack_image: 'ministackorg/ministack:1.5.43'
+  ministack_image: 'ministackorg/ministack:1.6.0'
   # OpenBAO: the Linux Foundation Apache-2.0 fork of HashiCorp Vault, used by the
   # Vault KMS e2e to exercise the hashivault:// signing/verification path against
   # a real Transit secrets engine. API-identical to Vault; the sigstore hashivault
@@ -251,7 +251,7 @@ testing_tools:
     linux_amd64: '6d31c65b03972c6dc4a14ab429f2928300518b26503f58723e532d1b0a3bbb52'
     linux_arm64: 'b98f2cc69fd9147fe4d405d859c57504571adec0d3611c3eefd04107c7ac00d0'
   # renovate: datasource=github-releases depName=kubernetes-sigs/karpenter depType=testing_tools
-  karpenter: 'v1.15.1'
+  karpenter: 'v1.15.2'
   # OCI registry for KWOK deployer-matrix CI (issue #843) and the ctlptl
   # registry `make cluster-create` starts.
   # Pulled from ECR Public (AWS's first-party mirror of Docker official
@@ -298,7 +298,7 @@ testing_tools:
   # renovate: datasource=github-releases depName=hauler-dev/hauler depType=testing_tools
   hauler: 'v2.1.2'
   # renovate: datasource=github-releases depName=zarf-dev/zarf depType=testing_tools
-  zarf: 'v1.0.1'
+  zarf: 'v1.1.0'
 # Quality Thresholds
 quality:
   coverage_threshold: '83'
